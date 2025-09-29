@@ -65,7 +65,7 @@
     "quick_buy_text": "description",
     "quick_buy_text_length": 30,
     "cart_type": "page",
-    "cart_icon": "bag",
+    "cart_icon": "shopping_cart",
     "enable_cart_notes": true,
     "enable_additional_buttons": true,
     "show_empty_cart_buttons": true,
