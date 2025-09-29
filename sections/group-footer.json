@@ -34,12 +34,13 @@
           "type": "text",
           "settings": {
             "title": "Our Mission",
-            "footer_text": "<p>Our purpose is to engage your senses so you can transform how you feel when you drive.    When you feel good about the drive, you feel good when you arrive.   </p><p>Why not use that time wisely?  </p><p>Rewire your brain.   </p><p>Its a revolution in the way people look at and think about their car air freshener.<br/></p>",
+            "footer_text": "<p>Our purpose is to engage your senses so you can transform how you feel when you drive.    When you feel good about the drive, you feel good when you arrive.  <br/></p>",
             "column_width": "30"
           }
         },
         "footer-block-3": {
           "type": "newsletter",
+          "disabled": true,
           "settings": {
             "title": "Newsletter",
             "text": "<p><strong>Dont miss out </strong>on new collections, scents, and <strong>exclusive</strong> <strong>offers.</strong></p>",
